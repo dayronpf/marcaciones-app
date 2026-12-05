@@ -6,6 +6,8 @@ Este repositorio solo publica el instalable. El código fuente no está aquí.
 
 ## Descargar
 
+**Página de descarga:** https://dayronpf.github.io/marcaciones-app/
+
 **Última versión:** [marcaciones.apk](https://github.com/dayronpf/marcaciones-app/releases/latest/download/marcaciones.apk)
 
 Ese enlace no cambia: siempre baja la versión más reciente. Las versiones anteriores están en [Releases](https://github.com/dayronpf/marcaciones-app/releases).
